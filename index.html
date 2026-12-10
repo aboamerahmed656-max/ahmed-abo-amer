@@ -3,125 +3,151 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أحمد أبو عامر | مساعد قانوني وصياغة عقود</title>
+<title>أحمد أبو عامر — مساعد قانوني وصياغة عقود</title>
 <meta name="description" content="أحمد أبو عامر، خريج كلية الحقوق ٢٠٢٥ ومساعد قانوني بخبرة سنتين: صياغة العقود والمذكرات، البحث القانوني، وتنظيم ملفات القضايا. كفر الشيخ، مصر.">
-<meta property="og:title" content="أحمد أبو عامر | مساعد قانوني">
+<meta property="og:title" content="أحمد أبو عامر — مساعد قانوني">
 <meta property="og:description" content="صياغة العقود والمذكرات القانونية، البحث القانوني، وتنظيم ملفات القضايا.">
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="ar_EG">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23101d2c'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23c9a95c' font-family='serif'%3E%D8%A3%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2314181c'/%3E%3Ctext x='32' y='45' font-size='30' text-anchor='middle' fill='%23c2a15c' font-family='serif'%3E%D8%A3%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#101d2c; --ink-2:#33475c; --ink-3:#5d6f80;
-    --paper:#fbf9f4; --card:#ffffff; --line:#e4ddcd;
-    --gold:#9a7b2f; --gold-soft:#f3ecd9; --wa:#1d7a4c;
-    --wrap:740px;
+    --ink:#14181c; --ink-2:#232b33; --body:#39434d; --muted:#6f7a85;
+    --paper:#f8f6f1; --card:#ffffff; --line:#ddd7ca; --line-soft:#e9e4d9;
+    --brass:#8a6a34; --brass-soft:#c2a15c; --wa:#1d6f4a;
+    --display:"Amiri","Noto Naskh Arabic",Georgia,serif;
+    --text:"IBM Plex Sans Arabic","Noto Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif;
+    --wrap:1080px;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
-  body{
-    margin:0; background:var(--paper); color:var(--ink);
-    font-family:"Segoe UI","Noto Sans Arabic","Noto Naskh Arabic",Tahoma,system-ui,-apple-system,sans-serif;
-    font-size:17px; line-height:1.75; -webkit-font-smoothing:antialiased;
-  }
-  h1,h2,h3{font-family:"Noto Naskh Arabic","Segoe UI",Georgia,serif; line-height:1.3; margin:0}
+  body{margin:0; background:var(--paper); color:var(--body); font-family:var(--text); font-size:17px; line-height:1.8; font-weight:400; -webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:var(--display); color:var(--ink); line-height:1.28; margin:0; font-weight:700; letter-spacing:0}
   p{margin:0}
   a{color:inherit}
-  .wrap{width:100%; max-width:var(--wrap); margin-inline:auto; padding-inline:20px}
+  .wrap{width:100%; max-width:var(--wrap); margin-inline:auto; padding-inline:24px}
+  .narrow{max-width:760px}
 
-  header.top{position:sticky; top:0; z-index:10; background:rgba(251,249,244,.94); backdrop-filter:blur(8px); border-block-end:1px solid var(--line)}
-  .top-inner{display:flex; align-items:center; justify-content:space-between; gap:12px; padding-block:11px}
-  .brand{display:flex; align-items:center; gap:10px; text-decoration:none}
-  .mark{width:36px;height:36px;flex:0 0 36px;border-radius:9px;background:var(--ink);color:#e9d9a9;display:grid;place-items:center;font-family:"Noto Naskh Arabic",Georgia,serif;font-size:20px;font-weight:700}
-  .brand-text{display:flex; flex-direction:column; line-height:1.2}
-  .brand-text strong{font-size:16px; font-weight:700}
-  .brand-text span{font-size:12px; color:var(--ink-3)}
-  .lang{border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; padding:6px 14px; font-size:13px; font-weight:600; cursor:pointer; font-family:inherit}
-  .lang:hover{border-color:var(--gold); color:var(--gold)}
+  /* header */
+  header.top{position:sticky; top:0; z-index:20; background:rgba(248,246,241,.94); backdrop-filter:blur(10px); border-block-end:1px solid var(--line-soft)}
+  .top-inner{display:flex; align-items:center; justify-content:space-between; gap:18px; padding-block:14px}
+  .brand{display:flex; align-items:center; gap:12px; text-decoration:none}
+  .monogram{width:40px;height:40px;flex:0 0 40px;display:grid;place-items:center;border:1px solid var(--brass);color:var(--brass);font-family:var(--display);font-size:19px;font-weight:700}
+  .brand-text{display:flex; flex-direction:column; line-height:1.25}
+  .brand-text strong{font-family:var(--display); font-size:17px; font-weight:700; color:var(--ink)}
+  .brand-text span{font-size:11.5px; letter-spacing:.06em; color:var(--muted)}
+  nav.links{display:flex; align-items:center; gap:26px}
+  nav.links a{font-size:14px; text-decoration:none; color:var(--body); padding-block:4px; border-block-end:1px solid transparent}
+  nav.links a:hover{color:var(--brass); border-color:var(--brass-soft)}
+  .lang{border:1px solid var(--line); background:transparent; color:var(--ink); padding:6px 13px; font-size:12.5px; letter-spacing:.08em; cursor:pointer; font-family:var(--text)}
+  .lang:hover{border-color:var(--brass); color:var(--brass)}
 
-  .hero{padding-block:40px 6px}
-  .chip{display:inline-block; background:var(--gold-soft); color:#6d5620; border:1px solid #e7dcc0; border-radius:999px; padding:4px 12px; font-size:12.5px; font-weight:600}
-  .hero h1{font-size:clamp(2rem,7vw,2.75rem); margin-block:14px 10px; letter-spacing:-.01em}
-  .lead{font-size:17.5px; color:var(--ink-2); max-width:34em}
-  .actions{display:flex; flex-wrap:wrap; gap:10px; margin-block:20px 0; align-items:center}
-  .btn{display:inline-flex; align-items:center; gap:8px; text-decoration:none; border-radius:10px; padding:11px 17px; font-size:15.5px; font-weight:600; border:1px solid transparent; transition:transform .12s ease, background .12s ease, border-color .12s ease}
-  .btn:active{transform:translateY(1px)}
-  .btn-wa{background:var(--wa); color:#fff}
-  .btn-wa:hover{background:#18663f}
-  .btn-ghost{background:var(--card); border-color:var(--line); color:var(--ink)}
-  .btn-ghost:hover{border-color:var(--gold); color:var(--gold)}
-  .btn svg{width:18px;height:18px;flex:0 0 18px}
-  .cv-alt{margin-block:10px 0; font-size:13.5px; color:var(--ink-3)}
-  .cv-alt a{text-decoration:none; border-block-end:1px solid var(--line); padding-block-end:1px}
-  .cv-alt a:hover{color:var(--gold); border-color:var(--gold)}
-  .status{display:flex; gap:9px; align-items:flex-start; margin-block:22px 0; padding:12px 14px; border:1px dashed #d9cfb6; border-radius:10px; background:#fdfaf1; color:#5c4a1d; font-size:14.5px}
-  .status svg{width:17px;height:17px;flex:0 0 17px;margin-top:4px}
+  /* hero */
+  .hero{background:var(--ink); color:#efece4; padding-block:clamp(52px,9vw,96px) clamp(44px,7vw,80px)}
+  .hero .wrap{display:grid; gap:26px}
+  .eyebrow{font-size:12px; letter-spacing:.16em; color:var(--brass-soft); text-transform:none}
+  .hero h1{color:#fff; font-size:clamp(2.4rem,7vw,4.1rem); letter-spacing:.01em}
+  .hero .rule{width:64px; height:1px; background:var(--brass-soft); opacity:.75}
+  .hero .statement{font-family:var(--display); font-size:clamp(1.15rem,2.6vw,1.5rem); line-height:1.6; color:#e7e2d6; max-width:26em}
+  .hero .support{font-size:15.5px; color:#a9b2bb; max-width:34em; line-height:1.85}
+  .hero .actions{display:flex; flex-wrap:wrap; gap:12px; margin-block-start:6px}
+  .btn{display:inline-flex; align-items:center; gap:9px; text-decoration:none; padding:13px 22px; font-size:15px; font-weight:500; border:1px solid transparent; transition:background .15s ease, color .15s ease, border-color .15s ease}
+  .btn svg{width:17px;height:17px;flex:0 0 17px}
+  .btn-solid{background:var(--brass-soft); color:#1b1408}
+  .btn-solid:hover{background:#d3b478}
+  .btn-line{border-color:#48525c; color:#e7e2d6}
+  .btn-line:hover{border-color:var(--brass-soft); color:#fff}
+  .hero .status{font-size:13.5px; color:#8e98a2; display:flex; gap:9px; align-items:flex-start; margin-block-start:10px; max-width:38em}
+  .hero .status svg{width:15px;height:15px;flex:0 0 15px;margin-top:5px;color:var(--brass-soft)}
+  .cv-alt{font-size:13px; color:#8e98a2; margin-block-start:2px}
+  .cv-alt a{color:#c8b283; text-decoration:none; border-block-end:1px solid rgba(200,178,131,.4)}
+  .hero-grid{display:grid; grid-template-columns:1fr 330px; gap:56px; align-items:start}
+  .hero-main{min-width:0}
+  .hero-side{border-inline-start:1px solid #2b333b; padding-inline-start:26px; margin-block-start:10px}
+  .hero-side h2{font-family:var(--text); font-size:11.5px; font-weight:500; letter-spacing:.16em; color:#7f8a95; margin-block-end:16px}
+  .hero-side dl{margin:0; display:grid; gap:15px}
+  .hero-side dt{font-size:12px; letter-spacing:.04em; color:#7f8a95; margin-block-end:2px}
+  .hero-side dd{margin:0; font-size:14.5px; color:#e2ded2; line-height:1.6}
 
-  section{padding-block:32px}
-  .sec-title{font-size:13px; font-weight:700; letter-spacing:.08em; color:var(--gold); margin-block-end:6px}
-  .sec-note{font-size:14.5px; color:var(--ink-3); margin-block-end:18px; max-width:36em}
-  .about p + p{margin-block-start:11px}
-  .about p{color:var(--ink-2)}
-  .facts{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-block-start:18px}
-  .fact{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:11px 14px}
-  .fact dt{font-size:12.5px; color:var(--ink-3); margin-block-end:1px}
-  .fact dd{margin:0; font-size:15px; font-weight:600}
+  /* section frame */
+  section.block{padding-block:clamp(46px,7vw,84px)}
+  .frame{display:grid; grid-template-columns:210px 1fr; gap:44px}
+  .label{font-size:12px; letter-spacing:.14em; color:var(--brass); padding-block-start:7px}
+  .label .num{display:block; font-family:var(--display); font-size:15px; letter-spacing:.05em; color:var(--muted); margin-block-end:4px}
+  .content{min-width:0}
+  h2.title{font-size:clamp(1.5rem,3.4vw,2.05rem); margin-block-end:14px}
+  .lede{font-size:17px; color:var(--body); max-width:38em}
+  .lede + .lede{margin-block-start:13px}
 
-  .exp{list-style:none; margin:0; padding:0; border-inline-start:2px solid var(--line); padding-inline-start:20px; display:grid; gap:24px}
-  .exp li{position:relative}
-  .exp li::before{content:""; position:absolute; inset-inline-start:-27px; top:8px; width:9px; height:9px; border-radius:50%; background:var(--gold); box-shadow:0 0 0 3px var(--paper)}
-  .exp h3{font-size:17.5px}
-  .exp .meta{font-size:13.5px; color:var(--ink-3); margin-block:2px 7px}
-  .exp ul{margin:0; padding-inline-start:18px; color:var(--ink-2); font-size:15.5px}
-  .exp ul li{margin-block:2px}
+  /* practice areas */
+  .areas{display:grid; grid-template-columns:1fr 1fr; gap:0 46px; margin-block-start:6px}
+  .area{padding-block:22px; border-block-start:1px solid var(--line-soft)}
+  .area:nth-child(-n+2){border-block-start:0; padding-block-start:6px}
+  .area h3{font-size:19px; margin-block-end:6px}
+  .area p{font-size:15px; color:var(--body); line-height:1.8}
+  .area .inc{display:block; margin-block-start:8px; font-size:13.5px; color:var(--muted)}
+  .area .eta{display:block; margin-block-start:6px; font-size:12.5px; letter-spacing:.03em; color:var(--brass)}
 
-  .services{display:grid; gap:12px}
-  .svc{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 16px 14px}
-  .svc-top{display:flex; align-items:baseline; justify-content:space-between; gap:12px}
-  .svc h3{font-size:17px}
-  .svc .eta{font-size:12.5px; color:#6d5620; background:var(--gold-soft); border:1px solid #e7dcc0; border-radius:999px; padding:2px 10px; white-space:nowrap}
-  .svc p{font-size:14.5px; color:var(--ink-2); margin-block:6px 8px}
-  .svc ul{margin:0; padding-inline-start:17px; font-size:14.5px; color:var(--ink-2)}
-  .svc ul li{margin-block:1.5px}
+  /* experience */
+  .entries{display:grid; gap:34px}
+  .entry h3{font-size:20px}
+  .entry .meta{font-size:13.5px; color:var(--muted); margin-block:4px 10px}
+  .entry ul{margin:0; padding-inline-start:18px; font-size:15.5px; line-height:1.85}
+  .entry ul li{margin-block:3px}
+  .status-line{margin-block-start:26px; padding:16px 18px; background:var(--card); border:1px solid var(--line-soft); font-size:14.5px; color:var(--body)}
+  .status-line strong{font-weight:600; color:var(--ink)}
 
-  .samples{display:grid; gap:14px}
-  .sample{background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden}
-  .sample-head{display:flex; align-items:center; gap:9px; padding:12px 15px; border-block-end:1px solid var(--line); background:#fcfaf4}
-  .tag{font-size:11px; font-weight:700; letter-spacing:.06em; color:#6d5620; background:var(--gold-soft); border:1px solid #e7dcc0; border-radius:6px; padding:2px 7px}
-  .sample h3{font-size:15.5px}
-  .doc{margin:0; padding:14px 16px; font-family:"Noto Naskh Arabic","Segoe UI",serif; font-size:14.5px; line-height:1.85; color:#243244; white-space:pre-wrap; word-break:break-word; background:transparent}
-  .doc b{color:var(--ink); font-weight:700}
-  table.idx{width:100%; border-collapse:collapse; font-size:14px}
-  table.idx th,table.idx td{text-align:start; padding:7px 10px; border-block-end:1px solid #eee7d8}
-  table.idx th{font-size:12.5px; color:var(--ink-3); font-weight:600; background:#fcfaf4}
-  table.idx td:first-child{color:var(--ink-3); width:36px}
+  /* samples */
+  .samples{display:grid; gap:22px; margin-block-start:4px}
+  .sample{background:var(--card); border:1px solid var(--line-soft)}
+  .sample-head{display:flex; align-items:baseline; gap:12px; padding:14px 20px; border-block-end:1px solid var(--line-soft)}
+  .sample-head h3{font-size:16.5px}
+  .sample-head .tag{font-size:10.5px; letter-spacing:.12em; color:var(--brass); white-space:nowrap}
+  .doc{margin:0; padding:18px 20px 20px; font-family:var(--display); font-size:15.5px; line-height:2; color:#2b333b; white-space:pre-wrap; word-break:break-word}
+  .doc b{color:var(--ink)}
+  table.idx{width:100%; border-collapse:collapse; font-size:14.5px; font-family:var(--text)}
+  table.idx th,table.idx td{text-align:start; padding:9px 12px; border-block-end:1px solid var(--line-soft)}
+  table.idx th{font-size:12px; letter-spacing:.06em; color:var(--muted); font-weight:500}
+  table.idx td:first-child{color:var(--muted); width:34px}
 
-  .steps{list-style:none; counter-reset:s; margin:0; padding:0; display:grid; gap:12px}
-  .steps li{counter-increment:s; position:relative; padding-inline-start:44px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding-block:13px; padding-inline-end:16px}
-  .steps li::before{content:counter(s); position:absolute; inset-inline-start:13px; top:12px; width:24px; height:24px; border-radius:50%; background:var(--ink); color:#e9d9a9; display:grid; place-items:center; font-size:13px; font-weight:700; font-family:"Segoe UI",sans-serif}
-  .steps strong{display:block; font-size:15.5px}
-  .steps span{font-size:14.5px; color:var(--ink-2)}
+  /* engagement */
+  .steps{display:grid; grid-template-columns:repeat(3,1fr); gap:26px; margin-block-start:6px}
+  .step{border-block-start:1px solid var(--line); padding-block-start:16px}
+  .step .n{font-family:var(--display); font-size:14px; color:var(--brass); letter-spacing:.08em}
+  .step h3{font-size:17px; margin-block:6px 6px}
+  .step p{font-size:14.5px; color:var(--body)}
 
-  .contact{background:var(--ink); color:#f4f0e6; border-radius:16px; padding:26px 22px; margin-block:6px 0}
-  .contact h2{font-size:22px; color:#fff}
-  .contact p{color:#c9d2dc; font-size:15.5px; margin-block:7px 16px}
-  .contact .actions{margin:0}
-  .contact .btn-wa{background:#25a35f}
-  .contact .btn-wa:hover{background:#1f8c51}
-  .contact .btn-ghost{background:transparent; border-color:#3b4c60; color:#e7ecf2}
-  .contact .btn-ghost:hover{border-color:#c9a95c; color:#e9d9a9}
-  .contact .reach{display:grid; gap:5px; margin-block-start:16px; font-size:14px; color:#a9b6c4}
-  .contact .reach a{color:#e9d9a9; text-decoration:none; border-block-end:1px solid rgba(233,217,169,.35); justify-self:start}
+  /* contact */
+  .contact{background:var(--ink); color:#efece4}
+  .contact .wrap{padding-block:clamp(44px,6vw,72px)}
+  .contact h2{color:#fff; font-size:clamp(1.6rem,4vw,2.3rem)}
+  .contact .lede{color:#a9b2bb; margin-block:12px 26px; font-size:16px}
+  .contact .actions{display:flex; flex-wrap:wrap; gap:12px}
+  .contact .details{display:grid; gap:8px; margin-block-start:28px; padding-block-start:22px; border-block-start:1px solid #2b333b; font-size:14px; color:#9aa4ae}
+  .contact .details a{color:#d8c69a; text-decoration:none; justify-self:start; border-block-end:1px solid rgba(216,198,154,.35)}
 
-  footer{padding-block:24px 34px; color:var(--ink-3); font-size:12.5px}
-  footer .wrap{display:flex; flex-wrap:wrap; gap:6px 14px; justify-content:space-between}
+  footer{padding-block:26px 38px; font-size:12.5px; color:var(--muted); border-block-start:1px solid var(--line-soft); background:var(--paper)}
+  footer .wrap{display:flex; flex-wrap:wrap; gap:8px 24px; justify-content:space-between}
 
-  @media (max-width:560px){
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr; gap:0}
+    .hero-side{display:none}
+    .frame{grid-template-columns:1fr; gap:18px}
+    .label{padding-block-start:0}
+    .label .num{display:inline; margin-inline-end:8px}
+    nav.links{display:none}
+  }
+  @media (max-width:640px){
     body{font-size:16.5px}
-    .facts{grid-template-columns:1fr}
-    .hero{padding-block:26px 4px}
-    section{padding-block:24px}
-    .svc-top{flex-direction:column; gap:6px; align-items:flex-start}
+    .areas{grid-template-columns:1fr; gap:0}
+    .area:nth-child(2){border-block-start:1px solid var(--line-soft); padding-block-start:22px}
+    .steps{grid-template-columns:1fr; gap:20px}
+    .wrap{padding-inline:20px}
+    .brand-text span{display:none}
+    .hero .actions .btn{width:100%; justify-content:center}
   }
   @media (prefers-reduced-motion:reduce){*{transition:none!important; scroll-behavior:auto!important}}
 </style>
@@ -131,169 +157,169 @@
 <header class="top">
   <div class="wrap top-inner">
     <a class="brand" href="#top">
-      <span class="mark" aria-hidden="true">أ</span>
+      <span class="monogram" aria-hidden="true">أ</span>
       <span class="brand-text">
         <strong data-ar="أحمد أبو عامر" data-en="Ahmed Abo Amer">أحمد أبو عامر</strong>
-        <span data-ar="مساعد قانوني" data-en="Legal Assistant">مساعد قانوني</span>
+        <span data-ar="مساعد قانوني · صياغة ومراجعة" data-en="Legal Assistant · Drafting and Review">مساعد قانوني · صياغة ومراجعة</span>
       </span>
     </a>
+    <nav class="links">
+      <a href="#about" data-ar="نبذة" data-en="Profile">نبذة</a>
+      <a href="#areas" data-ar="مجالات العمل" data-en="Practice">مجالات العمل</a>
+      <a href="#experience" data-ar="الخبرة" data-en="Experience">الخبرة</a>
+      <a href="#samples" data-ar="نماذج" data-en="Samples">نماذج</a>
+      <a href="#contact" data-ar="التواصل" data-en="Contact">التواصل</a>
+    </nav>
     <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
   </div>
 </header>
 
 <main>
-  <div class="wrap">
 
-    <section class="hero" aria-labelledby="h1">
-      <span class="chip" data-ar="ليسانس الحقوق · جامعة كفر الشيخ · ٢٠٢٥" data-en="LLB · Kafr El-Sheikh University · 2025">ليسانس الحقوق · جامعة كفر الشيخ · ٢٠٢٥</span>
-      <h1 id="h1" data-ar="أحمد أبو عامر" data-en="Ahmed Abo Amer">أحمد أبو عامر</h1>
-      <p class="lead" data-ar="مساعد قانوني بخبرة سنتين في مكتب محاماة. أعمل في صياغة العقود والمذكرات، والبحث القانوني، وتنظيم ملفات القضايا." data-en="Legal assistant with two years of experience in a law office. I work on contract and memorandum drafting, legal research, and organising case files.">مساعد قانوني بخبرة سنتين في مكتب محاماة. أعمل في صياغة العقود والمذكرات، والبحث القانوني، وتنظيم ملفات القضايا.</p>
-
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-main">
+      <div class="eyebrow" data-ar="ليسانس الحقوق · جامعة كفر الشيخ · ٢٠٢٥" data-en="LLB · Kafr El-Sheikh University · 2025">ليسانس الحقوق · جامعة كفر الشيخ · ٢٠٢٥</div>
+      <h1 data-ar="أحمد أبو عامر" data-en="Ahmed Abo Amer">أحمد أبو عامر</h1>
+      <div class="rule" aria-hidden="true"></div>
+      <p class="statement" data-ar="صياغة عقود ومذكرات، وبحث قانوني، وترتيب ملفات — بعناية المحامي في كل ورقة." data-en="Contracts and memoranda, legal research, and case files — drafted with a lawyer's care, page by page.">صياغة عقود ومذكرات، وبحث قانوني، وترتيب ملفات — بعناية المحامي في كل ورقة.</p>
+      <p class="support" data-ar="عملت سنتين مساعداً قانونياً في مكتب محاماة، على قضايا مدنية وجنائية وأحوال شخصية وتنفيذ. أقدّم اليوم الصياغة والبحث وتنظيم الملفات لمن يحتاج عملاً مكتوباً دقيقاً، عن بُعد أو بموعد في كفر الشيخ والإسكندرية." data-en="Two years as a legal assistant in a law office, on civil, criminal, personal-status and enforcement cases. I now provide drafting, research and file organisation for anyone who needs careful written work, remotely or by appointment in Kafr El-Sheikh and Alexandria.">عملت سنتين مساعداً قانونياً في مكتب محاماة، على قضايا مدنية وجنائية وأحوال شخصية وتنفيذ. أقدّم اليوم الصياغة والبحث وتنظيم الملفات لمن يحتاج عملاً مكتوباً دقيقاً، عن بُعد أو بموعد في كفر الشيخ والإسكندرية.</p>
       <div class="actions">
-        <a class="btn btn-wa" href="https://wa.me/201068434405" target="_blank" rel="noopener">
+        <a class="btn btn-solid" href="https://wa.me/201068434405" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.34-1.4a9.9 9.9 0 0 0 4.7 1.2h.01c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.48 2 12.04 2Zm5.8 14.06c-.24.68-1.4 1.3-1.94 1.35-.5.05-.96.23-3.35-.75-2.86-1.18-4.65-4.15-4.79-4.34-.14-.19-1.13-1.53-1.13-2.92 0-1.39.72-2.07.98-2.35.26-.28.57-.35.76-.35h.55c.17 0 .41-.07.63.5.24.6.8 2.06.87 2.2.07.15.12.32.02.51-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.28.75 1.26 1.62 2.04 1.11 1 2.05 1.31 2.34 1.46.29.14.46.12.63-.07.17-.19.72-.85.91-1.14.19-.29.38-.24.64-.14.26.1 1.66.79 1.95.93.29.14.48.21.55.33.07.12.07.68-.17 1.36Z"/></svg>
-          <span data-ar="كلّم على واتساب" data-en="Message on WhatsApp">كلّم على واتساب</span>
+          <span data-ar="ابدأ محادثة على واتساب" data-en="Start a WhatsApp conversation">ابدأ محادثة على واتساب</span>
         </a>
-        <a class="btn btn-ghost" href="ahmed-abo-amer-cv-ar.pdf" download>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/></svg>
-          <span data-ar="تحميل السيرة الذاتية" data-en="Download CV">تحميل السيرة الذاتية</span>
+        <a class="btn btn-line" href="ahmed-abo-amer-cv-ar.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/></svg>
+          <span data-ar="السيرة الذاتية" data-en="Curriculum vitae">السيرة الذاتية</span> <bdi dir="ltr">(PDF)</bdi>
         </a>
       </div>
-      <p class="cv-alt"><a href="ahmed-abo-amer-cv-en.pdf" download data-ar="أو السيرة الذاتية بالإنجليزي (PDF)" data-en="Or the CV in Arabic (PDF)">أو السيرة الذاتية بالإنجليزي (PDF)</a></p>
-
+      <p class="cv-alt"><a href="ahmed-abo-amer-cv-en.pdf" download><span data-ar="أو النسخة الإنجليزية من السيرة" data-en="Or the CV in Arabic">أو النسخة الإنجليزية من السيرة</span> <bdi dir="ltr">(PDF)</bdi></a></p>
       <p class="status">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11.5 11.5h1V17h-1z"/></svg>
-        <span data-ar="قيد النقابة تحت الإجراء — لم يحلف اليمين بعد. أعمل حالياً كمساعد قانوني، وأقدّم الخدمات المذكورة بهذه الصفة." data-en="Bar registration is in progress — the oath has not yet been taken. I currently work as a legal assistant and provide the services below in that capacity.">قيد النقابة تحت الإجراء — لم يحلف اليمين بعد. أعمل حالياً كمساعد قانوني، وأقدّم الخدمات المذكورة بهذه الصفة.</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11.6 11.4h.9v4.8h-.9z"/></svg>
+        <span data-ar="قيد النقابة تحت الإجراء — لم يحلف اليمين بعد. أعمل مساعداً قانونياً، وأقدّم الخدمات المذكورة في هذا الموقع بهذه الصفة." data-en="Bar registration is in progress — the oath has not yet been taken. I work as a legal assistant and provide the services described here in that capacity.">قيد النقابة تحت الإجراء — لم يحلف اليمين بعد. أعمل مساعداً قانونياً، وأقدّم الخدمات المذكورة في هذا الموقع بهذه الصفة.</span>
       </p>
-    </section>
-
-    <section class="about" aria-labelledby="t-about">
-      <h2 class="sec-title" id="t-about" data-ar="من أنا" data-en="About">من أنا</h2>
-      <p data-ar="من كوم دميس، مركز مطوبس، محافظة كفر الشيخ. خريج كلية الحقوق جامعة كفر الشيخ دفعة ٢٠٢٥، واشتغلت سنتين مساعد قانوني في مكتب محاماة من ٢٠٢٤ لـ ٢٠٢٦، في قضايا مدنية وجنائية وأحوال شخصية وتنفيذ." data-en="From Kom Demis, Metoubas, Kafr El-Sheikh governorate, Egypt. LLB graduate of Kafr El-Sheikh University, class of 2025, and worked for two years as a legal assistant in a law office from 2024 to 2026, on civil, criminal, personal-status and enforcement cases.">من كوم دميس، مركز مطوبس، محافظة كفر الشيخ. خريج كلية الحقوق جامعة كفر الشيخ دفعة ٢٠٢٥، واشتغلت سنتين مساعد قانوني في مكتب محاماة من ٢٠٢٤ لـ ٢٠٢٦، في قضايا مدنية وجنائية وأحوال شخصية وتنفيذ.</p>
-      <p data-ar="شغلي في المكتب كان على الورق في الأساس: صياغة العقود والمذكرات، وترتيب مستندات القضايا، والبحث في النصوص والأحكام المتعلقة بكل موضوع، وتجهيز أوراق الجلسات." data-en="My work in the office was mainly on paper: drafting contracts and memoranda, organising case documents, researching the statutes and rulings relevant to each matter, and preparing the papers for each hearing.">شغلي في المكتب كان على الورق في الأساس: صياغة العقود والمذكرات، وترتيب مستندات القضايا، والبحث في النصوص والأحكام المتعلقة بكل موضوع، وتجهيز أوراق الجلسات.</p>
-      <dl class="facts">
-        <div class="fact"><dt data-ar="اللغات" data-en="Languages">اللغات</dt><dd data-ar="العربية (لغة أم) · الإنجليزية (مبتدئ)" data-en="Arabic (native) · English (basic)">العربية (لغة أم) · الإنجليزية (مبتدئ)</dd></div>
-        <div class="fact"><dt data-ar="الموقع" data-en="Location">الموقع</dt><dd data-ar="كفر الشيخ، مصر" data-en="Kafr El-Sheikh, Egypt">كفر الشيخ، مصر</dd></div>
-      </dl>
-    </section>
-
-    <section aria-labelledby="t-exp">
-      <h2 class="sec-title" id="t-exp" data-ar="الخبرة والتعليم" data-en="Experience and education">الخبرة والتعليم</h2>
-      <ol class="exp">
-        <li>
-          <h3 data-ar="مساعد قانوني — مكتب محاماة" data-en="Legal Assistant — Law Office">مساعد قانوني — مكتب محاماة</h3>
-          <p class="meta" data-ar="كفر الشيخ · ٢٠٢٤ – ٢٠٢٦" data-en="Kafr El-Sheikh · 2024 – 2026">كفر الشيخ · ٢٠٢٤ – ٢٠٢٦</p>
-          <ul>
-            <li data-ar="متابعة قضايا مدنية وجنائية وأحوال شخصية وتنفيذ." data-en="Handling civil, criminal, personal-status and enforcement cases.">متابعة قضايا مدنية وجنائية وأحوال شخصية وتنفيذ.</li>
-            <li data-ar="صياغة العقود والمذكرات القانونية والإنذارات والمطالبات." data-en="Drafting contracts, legal memoranda, formal notices and claims.">صياغة العقود والمذكرات القانونية والإنذارات والمطالبات.</li>
-            <li data-ar="تنظيم ملفات القضايا وفهرسة المستندات وتجهيز أوراق الجلسات." data-en="Organising case files, indexing documents and preparing hearing papers.">تنظيم ملفات القضايا وفهرسة المستندات وتجهيز أوراق الجلسات.</li>
-            <li data-ar="البحث في النصوص القانونية والأحكام وتجميعها في مذكرات مرتبة بالمصادر." data-en="Researching statutes and rulings and compiling them into sourced briefs.">البحث في النصوص القانونية والأحكام وتجميعها في مذكرات مرتبة بالمصادر.</li>
-          </ul>
-        </li>
-        <li>
-          <h3 data-ar="ليسانس الحقوق — جامعة كفر الشيخ" data-en="LLB — Kafr El-Sheikh University">ليسانس الحقوق — جامعة كفر الشيخ</h3>
-          <p class="meta" data-ar="٢٠٢٥ · اجتزت مقابلة قبول نقابة المحامين" data-en="2025 · Passed the Bar Association admission interview">٢٠٢٥ · اجتزت مقابلة قبول نقابة المحامين</p>
-        </li>
-      </ol>
-    </section>
-
-    <section aria-labelledby="t-serv">
-      <h2 class="sec-title" id="t-serv" data-ar="الخدمات" data-en="Services">الخدمات</h2>
-      <p class="sec-note" data-ar="كل خدمة مكتوب فيها بتشمل إيه والمدة المعتادة للتسليم. المدة بتتحسب من يوم ما توصلني المستندات كاملة." data-en="Each service lists what it covers and the usual turnaround, counted from the day I receive the complete documents.">كل خدمة مكتوب فيها بتشمل إيه والمدة المعتادة للتسليم. المدة بتتحسب من يوم ما توصلني المستندات كاملة.</p>
-      <div class="services">
-
-        <article class="svc">
-          <div class="svc-top">
-            <h3 data-ar="صياغة العقود" data-en="Contract drafting">صياغة العقود</h3>
-            <span class="eta" data-ar="٢–٣ أيام عمل" data-en="2–3 working days">٢–٣ أيام عمل</span>
-          </div>
-          <p data-ar="عقد مكتوب بلغة واضحة، بيحدد حقوق والتزامات كل طرف ويقلل الخلاف بعدين." data-en="A written contract in plain language that sets out each party's rights and obligations and reduces later disputes.">عقد مكتوب بلغة واضحة، بيحدد حقوق والتزامات كل طرف ويقلل الخلاف بعدين.</p>
-          <ul>
-            <li data-ar="عقود إيجار، بيع، توكيل، واتفاقيات عمل بسيطة." data-en="Lease, sale, power-of-attorney and simple service agreements.">عقود إيجار، بيع، توكيل، واتفاقيات عمل بسيطة.</li>
-            <li data-ar="مراجعة عقد جاهز وتعديل البنود الضعيفة." data-en="Reviewing an existing contract and fixing weak clauses.">مراجعة عقد جاهز وتعديل البنود الضعيفة.</li>
-            <li data-ar="نسخة Word قابلة للتعديل، ونسخة PDF للتوقيع." data-en="An editable Word copy and a PDF for signing.">نسخة Word قابلة للتعديل، ونسخة PDF للتوقيع.</li>
-          </ul>
-        </article>
-
-        <article class="svc">
-          <div class="svc-top">
-            <h3 data-ar="المذكرات والإنذارات" data-en="Memoranda and formal notices">المذكرات والإنذارات</h3>
-            <span class="eta" data-ar="٣–٥ أيام عمل" data-en="3–5 working days">٣–٥ أيام عمل</span>
-          </div>
-          <p data-ar="مذكرة مرتبة: وقائع، ثم أسانيد قانونية، ثم طلبات محددة في الآخر." data-en="A structured memorandum: facts, then legal grounds, then specific requests at the end.">مذكرة مرتبة: وقائع، ثم أسانيد قانونية، ثم طلبات محددة في الآخر.</p>
-          <ul>
-            <li data-ar="مذكرات دفاع وطلبات ومطالبات." data-en="Defence memoranda, requests and claims.">مذكرات دفاع وطلبات ومطالبات.</li>
-            <li data-ar="إنذارات رسمية على يد محضر." data-en="Formal notices served through a court bailiff.">إنذارات رسمية على يد محضر.</li>
-            <li data-ar="صياغة مختصرة للمراسلات مع الطرف الآخر." data-en="Short drafting for correspondence with the other party.">صياغة مختصرة للمراسلات مع الطرف الآخر.</li>
-          </ul>
-        </article>
-
-        <article class="svc">
-          <div class="svc-top">
-            <h3 data-ar="البحث القانوني" data-en="Legal research">البحث القانوني</h3>
-            <span class="eta" data-ar="٢–٤ أيام عمل" data-en="2–4 working days">٢–٤ أيام عمل</span>
-          </div>
-          <p data-ar="مذكرة بحث في نقطة معينة، كل رأي فيها جنبه النص أو الحكم اللي بيستند عليه." data-en="A research brief on one point, with the statute or ruling behind each position cited next to it.">مذكرة بحث في نقطة معينة، كل رأي فيها جنبه النص أو الحكم اللي بيستند عليه.</p>
-          <ul>
-            <li data-ar="تجميع النصوص القانونية المتعلقة بموضوع." data-en="Gathering the statutes that govern a matter.">تجميع النصوص القانونية المتعلقة بموضوع.</li>
-            <li data-ar="الأحكام والسوابق القضائية ذات الصلة." data-en="Relevant court rulings and precedents.">الأحكام والسوابق القضائية ذات الصلة.</li>
-            <li data-ar="قائمة مصادر في الآخر، كل مصدر بمصدره." data-en="A source list at the end, each item with its citation.">قائمة مصادر في الآخر، كل مصدر بمصدره.</li>
-          </ul>
-        </article>
-
-        <article class="svc">
-          <div class="svc-top">
-            <h3 data-ar="تنظيم ملفات القضايا" data-en="Case file organisation">تنظيم ملفات القضايا</h3>
-            <span class="eta" data-ar="١–٢ يوم عمل" data-en="1–2 working days">١–٢ يوم عمل</span>
-          </div>
-          <p data-ar="الملف بيترتب بحيث تلاقي أي مستند في ثانية، وتعرف المطلوب في الجلسة الجاية." data-en="The file is arranged so any document is found in seconds and the next hearing's requirements are clear.">الملف بيترتب بحيث تلاقي أي مستند في ثانية، وتعرف المطلوب في الجلسة الجاية.</p>
-          <ul>
-            <li data-ar="فهرس مستندات بالتاريخ والوصف." data-en="A document index by date and description.">فهرس مستندات بالتاريخ والوصف.</li>
-            <li data-ar="تجهيز حافظة المستندات للجلسة." data-en="Preparing the document bundle for the hearing.">تجهيز حافظة المستندات للجلسة.</li>
-            <li data-ar="نسخة رقمية مرتبة في فولدرات." data-en="A tidy digital copy in folders.">نسخة رقمية مرتبة في فولدرات.</li>
-          </ul>
-        </article>
-
-        <article class="svc">
-          <div class="svc-top">
-            <h3 data-ar="أوراق الأحوال الشخصية" data-en="Personal-status paperwork">أوراق الأحوال الشخصية</h3>
-            <span class="eta" data-ar="٢–٤ أيام عمل" data-en="2–4 working days">٢–٤ أيام عمل</span>
-          </div>
-          <p data-ar="قائمة بالأوراق المطلوبة بالترتيب، وتجهيز المستندات قبل الجلسة عشان مايحصلش تأجيل." data-en="An ordered list of the required papers and preparation of the documents before the hearing so it is not adjourned.">قائمة بالأوراق المطلوبة بالترتيب، وتجهيز المستندات قبل الجلسة عشان مايحصلش تأجيل.</p>
-          <ul>
-            <li data-ar="قوائم المستندات المطلوبة لكل نوع دعوى." data-en="Checklists of the documents each type of case needs.">قوائم المستندات المطلوبة لكل نوع دعوى.</li>
-            <li data-ar="تجهيز صور وطلبات رسمية." data-en="Preparing copies and official applications.">تجهيز صور وطلبات رسمية.</li>
-            <li data-ar="ترتيب الأوراق بالشكل اللي بيطلبه المحضر." data-en="Ordering the papers the way the clerk's office asks for them.">ترتيب الأوراق بالشكل اللي بيطلبه المحضر.</li>
-          </ul>
-        </article>
-
-        <article class="svc">
-          <div class="svc-top">
-            <h3 data-ar="الصياغة والتنقيح بالعربية" data-en="Arabic legal writing and editing">الصياغة والتنقيح بالعربية</h3>
-            <span class="eta" data-ar="١–٣ أيام عمل" data-en="1–3 working days">١–٣ أيام عمل</span>
-          </div>
-          <p data-ar="نص قانوني بعربية سليمة وخالي من الأخطاء والركاكة، بنفس المعنى اللي انت عايزه." data-en="Legal text in clean, correct Arabic, with the meaning you intended kept intact.">نص قانوني بعربية سليمة وخالي من الأخطاء والركاكة، بنفس المعنى اللي انت عايزه.</p>
-          <ul>
-            <li data-ar="تنقيح لغوي وإملائي وتنسيق." data-en="Language and spelling editing, plus formatting.">تنقيح لغوي وإملائي وتنسيق.</li>
-            <li data-ar="إعادة صياغة النصوص المترجمة بشكل ركيك." data-en="Rewriting clumsily translated text.">إعادة صياغة النصوص المترجمة بشكل ركيك.</li>
-            <li data-ar="مراجعة تناسق المصطلحات في المستند." data-en="Checking that the terminology is consistent throughout.">مراجعة تناسق المصطلحات في المستند.</li>
-          </ul>
-        </article>
-
       </div>
-    </section>
+      <aside class="hero-side" aria-label="Quick facts">
+        <h2 data-ar="باختصار" data-en="At a glance">باختصار</h2>
+        <dl>
+          <div><dt data-ar="المؤهل" data-en="Qualification">المؤهل</dt><dd data-ar="ليسانس الحقوق — ٢٠٢٥" data-en="LLB — 2025">ليسانس الحقوق — ٢٠٢٥</dd></div>
+          <div><dt data-ar="الخبرة" data-en="Experience">الخبرة</dt><dd data-ar="سنتان مساعداً قانونياً في مكتب محاماة" data-en="Two years as a legal assistant in a law office">سنتان مساعداً قانونياً في مكتب محاماة</dd></div>
+          <div><dt data-ar="الموقع" data-en="Location">الموقع</dt><dd data-ar="كفر الشيخ، مصر" data-en="Kafr El-Sheikh, Egypt">كفر الشيخ، مصر</dd></div>
+          <div><dt data-ar="اللغات" data-en="Languages">اللغات</dt><dd data-ar="العربية (لغة أم) · الإنجليزية (مقروءة)" data-en="Arabic (native) · English (reading)">العربية (لغة أم) · الإنجليزية (مقروءة)</dd></div>
+          <div><dt data-ar="التوفر" data-en="Availability">التوفر</dt><dd data-ar="عن بُعد · مواعيد في كفر الشيخ والإسكندرية" data-en="Remote · meetings in Kafr El-Sheikh and Alexandria">عن بُعد · مواعيد في كفر الشيخ والإسكندرية</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
 
-    <section aria-labelledby="t-samples">
-      <h2 class="sec-title" id="t-samples" data-ar="نماذج من الشغل" data-en="Work samples">نماذج من الشغل</h2>
-      <p class="sec-note" data-ar="نماذج توضيحية من نوع المستندات اللي بصيغها، بأسماء وتواريخ وأرقام بديلة. مش أعمال عملاء، ومفيش فيها أي بيانات حقيقية." data-en="Illustrative templates of the kind of documents I draft, with placeholder names, dates and numbers. Not client work, and no real data in them.">نماذج توضيحية من نوع المستندات اللي بصيغها، بأسماء وتواريخ وأرقام بديلة. مش أعمال عملاء، ومفيش فيها أي بيانات حقيقية.</p>
-      <div class="samples">
+  <section class="block" id="about">
+    <div class="wrap frame">
+      <div class="label"><span class="num">٠١</span><span data-ar="نبذة" data-en="Profile">نبذة</span></div>
+      <div class="content narrow">
+        <h2 class="title" data-ar="من أنا" data-en="Who I am">من أنا</h2>
+        <p class="lede" data-ar="من كوم دميس، مركز مطوبس، محافظة كفر الشيخ. خريج كلية الحقوق جامعة كفر الشيخ دفعة ٢٠٢٥، واشتغلت سنتين مساعداً قانونياً في مكتب محاماة من ٢٠٢٤ إلى ٢٠٢٦." data-en="From Kom Demis, Metoubas, Kafr El-Sheikh governorate, Egypt. An LLB graduate of Kafr El-Sheikh University, class of 2025, and two years a legal assistant in a law office, 2024 to 2026.">من كوم دميس، مركز مطوبس، محافظة كفر الشيخ. خريج كلية الحقوق جامعة كفر الشيخ دفعة ٢٠٢٥، واشتغلت سنتين مساعداً قانونياً في مكتب محاماة من ٢٠٢٤ إلى ٢٠٢٦.</p>
+        <p class="lede" data-ar="الشغل في المكتب كان على الورق: صياغة العقود والمذكرات، والبحث في النصوص والأحكام، وترتيب مستندات القضايا وتجهيز أوراق الجلسات. اتعلمت هناك إن الورقة المكتوبة كويس تمنع خلافاً بعد شهور، وإن الترتيب الجيد للملف يوفّر جلسة كاملة." data-en="The work in the office was on paper: drafting contracts and memoranda, researching statutes and rulings, and organising case documents and hearing papers. What I learned there is that a well-drafted page prevents a dispute months later, and that a well-ordered file saves an entire hearing.">الشغل في المكتب كان على الورق: صياغة العقود والمذكرات، والبحث في النصوص والأحكام، وترتيب مستندات القضايا وتجهيز أوراق الجلسات. اتعلمت هناك إن الورقة المكتوبة كويس تمنع خلافاً بعد شهور، وإن الترتيب الجيد للملف يوفّر جلسة كاملة.</p>
+        <p class="lede" data-ar="أعمل بالعربية كلغة أم، وبالإنجليزية في القراءة والمراسلة البسيطة. وأقبل العمل عن بُعد، ولقاءات في كفر الشيخ والإسكندرية." data-en="I work in Arabic as a native speaker, and in English for reading and simple correspondence. I take remote work and meetings in Kafr El-Sheikh and Alexandria.">أعمل بالعربية كلغة أم، وبالإنجليزية في القراءة والمراسلة البسيطة. وأقبل العمل عن بُعد، ولقاءات في كفر الشيخ والإسكندرية.</p>
+      </div>
+    </div>
+  </section>
 
-        <article class="sample">
-          <div class="sample-head">
-            <span class="tag" data-ar="نموذج" data-en="Template">نموذج</span>
-            <h3 data-ar="بنود من عقد إيجار" data-en="Clauses from a lease">بنود من عقد إيجار</h3>
-          </div>
-          <pre class="doc" data-ar="&lt;b&gt;البند الثاني — مدة الإيجار&lt;/b&gt;
+  <section class="block" id="areas" style="border-block-start:1px solid var(--line-soft)">
+    <div class="wrap frame">
+      <div class="label"><span class="num">٠٢</span><span data-ar="مجالات العمل" data-en="Practice">مجالات العمل</span></div>
+      <div class="content">
+        <h2 class="title" data-ar="ما أقدّمه" data-en="What I do">ما أقدّمه</h2>
+        <p class="lede" data-ar="كل عمل يسلَّم مكتوباً، بالعربية، وبمراجعة نهائية قبل التسليم. المدة المعتادة تبدأ من يوم وصول المستندات كاملة." data-en="Every piece is delivered in writing, in Arabic, and reviewed before handover. The usual turnaround runs from the day the complete documents arrive.">كل عمل يسلّم مكتوباً، بالعربية، وبمراجعة نهائية قبل التسليم. المدة المعتادة تبدأ من يوم وصول المستندات كاملة.</p>
+        <div class="areas">
+
+          <article class="area">
+            <h3 data-ar="صياغة العقود" data-en="Contract drafting">صياغة العقود</h3>
+            <p data-ar="عقد بلغة واضحة يحدد حقوق والتزامات كل طرف، ويقلل الخلاف بعد التنفيذ." data-en="A contract in plain language that sets out each party's rights and obligations and reduces disputes later.">عقد بلغة واضحة يحدد حقوق والتزامات كل طرف، ويقلل الخلاف بعد التنفيذ.</p>
+            <span class="inc" data-ar="عقود إيجار · بيع · توكيل · اتفاقيات عمل" data-en="Lease · sale · power of attorney · service agreements">عقود إيجار · بيع · توكيل · اتفاقيات عمل</span>
+            <span class="eta" data-ar="المدة المعتادة: ٢–٣ أيام عمل" data-en="Usual turnaround: 2–3 working days">المدة المعتادة: ٢–٣ أيام عمل</span>
+          </article>
+
+          <article class="area">
+            <h3 data-ar="مراجعة العقود" data-en="Contract review">مراجعة العقود</h3>
+            <p data-ar="قراءة عقد جاهز وتحديد البنود الضعيفة أو الغامضة، مع صياغة بديل لكل بند." data-en="Reading an existing contract, flagging weak or ambiguous clauses, and drafting an alternative for each.">قراءة عقد جاهز وتحديد البنود الضعيفة أو الغامضة، مع صياغة بديل لكل بند.</p>
+            <span class="inc" data-ar="تقرير ملاحظات · تعديلات مقترحة · نسخة نظيفة" data-en="Notes report · proposed amendments · clean copy">تقرير ملاحظات · تعديلات مقترحة · نسخة نظيفة</span>
+            <span class="eta" data-ar="المدة المعتادة: ١–٣ أيام عمل" data-en="Usual turnaround: 1–3 working days">المدة المعتادة: ١–٣ أيام عمل</span>
+          </article>
+
+          <article class="area">
+            <h3 data-ar="المذكرات والإنذارات" data-en="Memoranda and notices">المذكرات والإنذارات</h3>
+            <p data-ar="مذكرة مرتبة: وقائع، ثم أسانيد قانونية، ثم طلبات محددة في النهاية." data-en="A structured memorandum: facts, then legal grounds, then specific requests at the end.">مذكرة مرتبة: وقائع، ثم أسانيد قانونية، ثم طلبات محددة في النهاية.</p>
+            <span class="inc" data-ar="مذكرات دفاع · مطالبات · إنذارات رسمية" data-en="Defence memoranda · claims · formal notices">مذكرات دفاع · مطالبات · إنذارات رسمية</span>
+            <span class="eta" data-ar="المدة المعتادة: ٣–٥ أيام عمل" data-en="Usual turnaround: 3–5 working days">المدة المعتادة: ٣–٥ أيام عمل</span>
+          </article>
+
+          <article class="area">
+            <h3 data-ar="البحث القانوني" data-en="Legal research">البحث القانوني</h3>
+            <p data-ar="مذكرة بحث في نقطة محددة، كل رأي فيها بجانبه النص أو الحكم الذي يستند إليه." data-en="A research brief on one point, with the statute or ruling behind each position cited next to it.">مذكرة بحث في نقطة محددة، كل رأي فيها بجانبه النص أو الحكم الذي يستند إليه.</p>
+            <span class="inc" data-ar="نصوص · أحكام · سوابق · قائمة مصادر" data-en="Statutes · rulings · precedents · source list">نصوص · أحكام · سوابق · قائمة مصادر</span>
+            <span class="eta" data-ar="المدة المعتادة: ٢–٤ أيام عمل" data-en="Usual turnaround: 2–4 working days">المدة المعتادة: ٢–٤ أيام عمل</span>
+          </article>
+
+          <article class="area">
+            <h3 data-ar="تنظيم ملفات القضايا" data-en="Case file organisation">تنظيم ملفات القضايا</h3>
+            <p data-ar="ملف يترتب بحيث تجد أي مستند في ثانية، وتعرف المطلوب في الجلسة القادمة." data-en="A file arranged so any document is found in seconds and the next hearing's requirements are clear.">ملف يترتب بحيث تجد أي مستند في ثانية، وتعرف المطلوب في الجلسة القادمة.</p>
+            <span class="inc" data-ar="فهرس مستندات · حافظة جلسة · نسخة رقمية" data-en="Document index · hearing bundle · digital copy">فهرس مستندات · حافظة جلسة · نسخة رقمية</span>
+            <span class="eta" data-ar="المدة المعتادة: ١–٢ يوم عمل" data-en="Usual turnaround: 1–2 working days">المدة المعتادة: ١–٢ يوم عمل</span>
+          </article>
+
+          <article class="area">
+            <h3 data-ar="أوراق الأحوال الشخصية" data-en="Personal-status paperwork">أوراق الأحوال الشخصية</h3>
+            <p data-ar="قائمة بالأوراق المطلوبة بالترتيب، وتجهيز المستندات قبل الجلسة حتى لا تُأجَّل." data-en="An ordered list of the required papers, prepared before the hearing so it is not adjourned.">قائمة بالأوراق المطلوبة بالترتيب، وتجهيز المستندات قبل الجلسة حتى لا تُأجَّل.</p>
+            <span class="inc" data-ar="قوائم مستندات · صور وطلبات · ترتيب القلم" data-en="Document checklists · copies and applications · clerk-ready order">قوائم مستندات · صور وطلبات · ترتيب القلم</span>
+            <span class="eta" data-ar="المدة المعتادة: ٢–٤ أيام عمل" data-en="Usual turnaround: 2–4 working days">المدة المعتادة: ٢–٤ أيام عمل</span>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="experience" style="border-block-start:1px solid var(--line-soft)">
+    <div class="wrap frame">
+      <div class="label"><span class="num">٠٣</span><span data-ar="الخبرة" data-en="Experience">الخبرة</span></div>
+      <div class="content narrow">
+        <h2 class="title" data-ar="الخبرة والتعليم" data-en="Experience and education">الخبرة والتعليم</h2>
+        <div class="entries">
+          <article class="entry">
+            <h3 data-ar="مساعد قانوني — مكتب محاماة" data-en="Legal Assistant — Law Office">مساعد قانوني — مكتب محاماة</h3>
+            <p class="meta" data-ar="كفر الشيخ · ٢٠٢٤ – ٢٠٢٦" data-en="Kafr El-Sheikh · 2024 – 2026">كفر الشيخ · ٢٠٢٤ – ٢٠٢٦</p>
+            <ul>
+              <li data-ar="متابعة قضايا مدنية وجنائية وأحوال شخصية وقضايا تنفيذ." data-en="Handling civil, criminal, personal-status and enforcement cases.">متابعة قضايا مدنية وجنائية وأحوال شخصية وقضايا تنفيذ.</li>
+              <li data-ar="صياغة العقود والمذكرات القانونية والإنذارات والمطالبات." data-en="Drafting contracts, legal memoranda, formal notices and claims.">صياغة العقود والمذكرات القانونية والإنذارات والمطالبات.</li>
+              <li data-ar="البحث في النصوص القانونية والأحكام وتجميعها في مذكرات مرتبة بالمصادر." data-en="Researching statutes and rulings and compiling them into sourced briefs.">البحث في النصوص القانونية والأحكام وتجميعها في مذكرات مرتبة بالمصادر.</li>
+              <li data-ar="تنظيم ملفات القضايا وفهرسة المستندات وتجهيز أوراق الجلسات." data-en="Organising case files, indexing documents and preparing hearing papers.">تنظيم ملفات القضايا وفهرسة المستندات وتجهيز أوراق الجلسات.</li>
+            </ul>
+          </article>
+          <article class="entry">
+            <h3 data-ar="ليسانس الحقوق — جامعة كفر الشيخ" data-en="LLB — Kafr El-Sheikh University">ليسانس الحقوق — جامعة كفر الشيخ</h3>
+            <p class="meta" data-ar="٢٠٢٥ · اجتزت مقابلة قبول نقابة المحامين" data-en="2025 · Passed the Bar Association admission interview">٢٠٢٥ · اجتزت مقابلة قبول نقابة المحامين</p>
+          </article>
+        </div>
+        <p class="status-line"><strong data-ar="الموقف المهني: " data-en="Professional status: ">الموقف المهني: </strong><span data-ar="قيد النقابة تحت الإجراء، ولم يحلف اليمين بعد. الأعمال المقدَّمة هنا هي صياغة ومراجعة وبحث وتنظيم ملفات، وليست تمثيلاً أمام المحاكم." data-en="bar registration is in progress and the oath has not yet been taken. The work offered here is drafting, review, research and file organisation, not representation before the courts.">قيد النقابة تحت الإجراء، ولم يحلف اليمين بعد. الأعمال المقدَّمة هنا هي صياغة ومراجعة وبحث وتنظيم ملفات، وليست تمثيلاً أمام المحاكم.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="samples" style="border-block-start:1px solid var(--line-soft)">
+    <div class="wrap frame">
+      <div class="label"><span class="num">٠٤</span><span data-ar="نماذج" data-en="Samples">نماذج</span></div>
+      <div class="content">
+        <h2 class="title" data-ar="نماذج من الأسلوب" data-en="Samples of the work">نماذج من الأسلوب</h2>
+        <p class="lede" data-ar="ثلاثة نماذج توضيحية توضّح شكل الورقة التي أسلّمها. الأسماء والتواريخ والأرقام بين أقواس متروكة لتُملأ في كل حالة، ولا يوجد فيها عمل عميل أو بيانات حقيقية." data-en="Three illustrative templates showing the shape of the documents I deliver. Names, dates and figures in brackets are left to be filled for each matter; none of it is client work or real data.">ثلاثة نماذج توضيحية توضّح شكل الورقة التي أسلّمها. الأسماء والتواريخ والأرقام بين أقواس متروكة لتُملأ في كل حالة، ولا يوجد فيها عمل عميل أو بيانات حقيقية.</p>
+
+        <div class="samples">
+          <article class="sample">
+            <div class="sample-head">
+              <span class="tag" data-ar="نموذج ١" data-en="Template 1">نموذج ١</span>
+              <h3 data-ar="بنود من عقد إيجار" data-en="Clauses from a lease">بنود من عقد إيجار</h3>
+            </div>
+            <pre class="doc" data-ar="&lt;b&gt;البند الثاني — مدة الإيجار&lt;/b&gt;
 يُؤجَّر المكان الموضح بالبند الأول لمدة [سنة] تبدأ من [التاريخ] وتنتهي بانتهاء مدتها دون حاجة إلى تنبيه، ما لم يتفق الطرفان كتابةً على التجديد.
 
 &lt;b&gt;البند الرابع — التأمين&lt;/b&gt;
@@ -315,18 +341,18 @@ The second party shall use the premises for the agreed purpose, pay the rent on 
 
 &lt;b&gt;البند السادس — التزامات المستأجر&lt;/b&gt;
 يلتزم الطرف الثاني باستخدام المكان في الغرض المتفق عليه، وبسداد الأجرة في مواعيدها، وبعدم التأجير من الباطن أو التنازل عن الإيجار للغير دون موافقة كتابية من الطرف الأول.</pre>
-        </article>
+          </article>
 
-        <article class="sample">
-          <div class="sample-head">
-            <span class="tag" data-ar="نموذج" data-en="Template">نموذج</span>
-            <h3 data-ar="هيكل مذكرة بدفاع" data-en="Structure of a defence memorandum">هيكل مذكرة بدفاع</h3>
-          </div>
-          <pre class="doc" data-ar="&lt;b&gt;أولاً — الوقائع&lt;/b&gt;
-سرد مرتب بالتواريخ، كل واقعة في سطر، بدون رأي أو تعليق.
+          <article class="sample">
+            <div class="sample-head">
+              <span class="tag" data-ar="نموذج ٢" data-en="Template 2">نموذج ٢</span>
+              <h3 data-ar="هيكل مذكرة بدفاع" data-en="Structure of a defence memorandum">هيكل مذكرة بدفاع</h3>
+            </div>
+            <pre class="doc" data-ar="&lt;b&gt;أولاً — الوقائع&lt;/b&gt;
+سرد مرتب بالتواريخ، كل واقعة في سطر، دون رأي أو تعليق.
 
 &lt;b&gt;ثانياً — الأسانيد القانونية&lt;/b&gt;
-النص القانوني، ثم تطبيقه على الوقائع، ثم الأحكام المؤيدة له، كل نقطة في فقرة مستقلة.
+النص القانوني، ثم تطبيقه على الوقائع، ثم الأحكام المؤيدة له، وكل نقطة في فقرة مستقلة.
 
 &lt;b&gt;ثالثاً — الدفوع&lt;/b&gt;
 الدفع الشكلي أولاً، ثم الدفع الموضوعي، وكل دفع مقصور على سببه.
@@ -343,111 +369,120 @@ Procedural pleas first, then substantive ones, each plea confined to its own gro
 
 &lt;b&gt;4 — Requests&lt;/b&gt;
 Specific, numbered requests, one per line, closing the memorandum.">&lt;b&gt;أولاً — الوقائع&lt;/b&gt;
-سرد مرتب بالتواريخ، كل واقعة في سطر، بدون رأي أو تعليق.
+سرد مرتب بالتواريخ، كل واقعة في سطر، دون رأي أو تعليق.
 
 &lt;b&gt;ثانياً — الأسانيد القانونية&lt;/b&gt;
-النص القانوني، ثم تطبيقه على الوقائع، ثم الأحكام المؤيدة له، كل نقطة في فقرة مستقلة.
+النص القانوني، ثم تطبيقه على الوقائع، ثم الأحكام المؤيدة له، وكل نقطة في فقرة مستقلة.
 
 &lt;b&gt;ثالثاً — الدفوع&lt;/b&gt;
 الدفع الشكلي أولاً، ثم الدفع الموضوعي، وكل دفع مقصور على سببه.
 
 &lt;b&gt;رابعاً — الطلبات&lt;/b&gt;
 طلبات محددة ومرقمة، كل طلب في سطر، وبها تُختم المذكرة.</pre>
-        </article>
+          </article>
 
-        <article class="sample">
-          <div class="sample-head">
-            <span class="tag" data-ar="نموذج" data-en="Template">نموذج</span>
-            <h3 data-ar="فهرس ملف قضية" data-en="Case file index">فهرس ملف قضية</h3>
-          </div>
-          <div class="doc" data-ar="" data-en="">
-            <table class="idx">
-              <thead>
-                <tr>
-                  <th data-ar="م" data-en="#">#</th>
-                  <th data-ar="المستند" data-en="Document">المستند</th>
-                  <th data-ar="التاريخ" data-en="Date">التاريخ</th>
-                  <th data-ar="ملاحظات" data-en="Notes">ملاحظات</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>١</td>
-                  <td data-ar="عقد الإيجار — صورة" data-en="Lease — copy">عقد الإيجار — صورة</td>
-                  <td data-ar="[التاريخ]" data-en="[date]">[التاريخ]</td>
-                  <td data-ar="الأصل مع العميل" data-en="Original held by the client">الأصل مع العميل</td>
-                </tr>
-                <tr>
-                  <td>٢</td>
-                  <td data-ar="إنذار رسمي" data-en="Formal notice">إنذار رسمي</td>
-                  <td data-ar="[التاريخ]" data-en="[date]">[التاريخ]</td>
-                  <td data-ar="أُعلن في [التاريخ]" data-en="Served on [date]">أُعلن في [التاريخ]</td>
-                </tr>
-                <tr>
-                  <td>٣</td>
-                  <td data-ar="محضر الجلسة" data-en="Hearing minutes">محضر الجلسة</td>
-                  <td data-ar="[التاريخ]" data-en="[date]">[التاريخ]</td>
-                  <td data-ar="تأجيل لجلسة [التاريخ]" data-en="Adjourned to [date]">تأجيل لجلسة [التاريخ]</td>
-                </tr>
-                <tr>
-                  <td>٤</td>
-                  <td data-ar="حافظة المستندات" data-en="Document bundle">حافظة المستندات</td>
-                  <td data-ar="—" data-en="—">—</td>
-                  <td data-ar="تُقدَّم في الجلسة القادمة" data-en="To be filed at the next hearing">تُقدَّم في الجلسة القادمة</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <section aria-labelledby="t-start">
-      <h2 class="sec-title" id="t-start" data-ar="كيف نبدأ" data-en="How to start">كيف نبدأ</h2>
-      <ol class="steps">
-        <li>
-          <strong data-ar="ابعت رسالة على واتساب" data-en="Send a WhatsApp message">ابعت رسالة على واتساب</strong>
-          <span data-ar="اكتب نوع المطلوب في سطر: عقد، مذكرة، بحث، أو ترتيب ملف." data-en="One line on what you need: a contract, a memorandum, research, or a file to organise.">اكتب نوع المطلوب في سطر: عقد، مذكرة، بحث، أو ترتيب ملف.</span>
-        </li>
-        <li>
-          <strong data-ar="قوللي تفاصيل الموضوع والمستندات" data-en="Give me the details and the documents">قوللي تفاصيل الموضوع والمستندات</strong>
-          <span data-ar="ابعت المستندات أو صورها، وأنا أقولك لو ناقص حاجة قبل ما أبدأ." data-en="Send the documents or photos of them, and I will tell you if anything is missing before I start.">ابعت المستندات أو صورها، وأنا أقولك لو ناقص حاجة قبل ما أبدأ.</span>
-        </li>
-        <li>
-          <strong data-ar="توصلك مدة التنفيذ والأجر قبل البدء" data-en="You get the timeline and the fee before I start">توصلك مدة التنفيذ والأجر قبل البدء</strong>
-          <span data-ar="مفيش شغل يبدأ قبل ما توافق على المدة والأجر كتابةً." data-en="No work starts before you agree the timeline and fee in writing.">مفيش شغل يبدأ قبل ما توافق على المدة والأجر كتابةً.</span>
-        </li>
-      </ol>
-    </section>
-
-    <section aria-labelledby="t-contact">
-      <div class="contact">
-        <h2 id="t-contact" data-ar="للتواصل" data-en="Get in touch">للتواصل</h2>
-        <p data-ar="ابعتلي تفاصيل المطلوب على واتساب، وأرد عليك في أقرب وقت." data-en="Send me the details on WhatsApp and I will reply as soon as I can.">ابعتلي تفاصيل المطلوب على واتساب، وأرد عليك في أقرب وقت.</p>
-        <div class="actions">
-          <a class="btn btn-wa" href="https://wa.me/201068434405" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.34-1.4a9.9 9.9 0 0 0 4.7 1.2h.01c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.48 2 12.04 2Zm5.8 14.06c-.24.68-1.4 1.3-1.94 1.35-.5.05-.96.23-3.35-.75-2.86-1.18-4.65-4.15-4.79-4.34-.14-.19-1.13-1.53-1.13-2.92 0-1.39.72-2.07.98-2.35.26-.28.57-.35.76-.35h.55c.17 0 .41-.07.63.5.24.6.8 2.06.87 2.2.07.15.12.32.02.51-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.28.75 1.26 1.62 2.04 1.11 1 2.05 1.31 2.34 1.46.29.14.46.12.63-.07.17-.19.72-.85.91-1.14.19-.29.38-.24.64-.14.26.1 1.66.79 1.95.93.29.14.48.21.55.33.07.12.07.68-.17 1.36Z"/></svg>
-            <span data-ar="واتساب: ٠١٠٦٨ ٤٣٤ ٤٠٥" data-en="WhatsApp: +20 106 843 4405">واتساب: ٠١٠٦٨ ٤٣٤ ٤٠٥</span>
-          </a>
-          <a class="btn btn-ghost" href="mailto:aboamerahmed656@gmail.com">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
-            <span data-ar="ابعت إيميل" data-en="Send an email">ابعت إيميل</span>
-          </a>
-        </div>
-        <div class="reach">
-          <span data-ar="متاح للعمل عن بُعد وللمواعيد في كفر الشيخ والإسكندرية." data-en="Available for remote work and for meetings in Kafr El-Sheikh and Alexandria.">متاح للعمل عن بُعد وللمواعيد في كفر الشيخ والإسكندرية.</span>
-          <a href="mailto:aboamerahmed656@gmail.com" dir="ltr">aboamerahmed656@gmail.com</a>
+          <article class="sample">
+            <div class="sample-head">
+              <span class="tag" data-ar="نموذج ٣" data-en="Template 3">نموذج ٣</span>
+              <h3 data-ar="فهرس ملف قضية" data-en="Case file index">فهرس ملف قضية</h3>
+            </div>
+            <div class="doc">
+              <table class="idx">
+                <thead>
+                  <tr>
+                    <th data-ar="م" data-en="#">#</th>
+                    <th data-ar="المستند" data-en="Document">المستند</th>
+                    <th data-ar="التاريخ" data-en="Date">التاريخ</th>
+                    <th data-ar="ملاحظات" data-en="Notes">ملاحظات</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>١</td>
+                    <td data-ar="عقد الإيجار — صورة" data-en="Lease — copy">عقد الإيجار — صورة</td>
+                    <td data-ar="[التاريخ]" data-en="[date]">[التاريخ]</td>
+                    <td data-ar="الأصل مع العميل" data-en="Original held by the client">الأصل مع العميل</td>
+                  </tr>
+                  <tr>
+                    <td>٢</td>
+                    <td data-ar="إنذار رسمي" data-en="Formal notice">إنذار رسمي</td>
+                    <td data-ar="[التاريخ]" data-en="[date]">[التاريخ]</td>
+                    <td data-ar="أُعلن في [التاريخ]" data-en="Served on [date]">أُعلن في [التاريخ]</td>
+                  </tr>
+                  <tr>
+                    <td>٣</td>
+                    <td data-ar="محضر الجلسة" data-en="Hearing minutes">محضر الجلسة</td>
+                    <td data-ar="[التاريخ]" data-en="[date]">[التاريخ]</td>
+                    <td data-ar="تأجيل إلى جلسة [التاريخ]" data-en="Adjourned to [date]">تأجيل إلى جلسة [التاريخ]</td>
+                  </tr>
+                  <tr>
+                    <td>٤</td>
+                    <td data-ar="حافظة المستندات" data-en="Document bundle">حافظة المستندات</td>
+                    <td data-ar="—" data-en="—">—</td>
+                    <td data-ar="تُقدَّم في الجلسة القادمة" data-en="To be filed at the next hearing">تُقدَّم في الجلسة القادمة</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
+  <section class="block" id="start" style="border-block-start:1px solid var(--line-soft)">
+    <div class="wrap frame">
+      <div class="label"><span class="num">٠٥</span><span data-ar="كيف نبدأ" data-en="Engagement">كيف نبدأ</span></div>
+      <div class="content">
+        <h2 class="title" data-ar="ثلاث خطوات قبل أي عمل" data-en="Three steps before any work">ثلاث خطوات قبل أي عمل</h2>
+        <div class="steps">
+          <div class="step">
+            <span class="n" data-ar="الخطوة الأولى" data-en="Step one">الخطوة الأولى</span>
+            <h3 data-ar="رسالة على واتساب" data-en="A WhatsApp message">رسالة على واتساب</h3>
+            <p data-ar="اكتب نوع المطلوب في سطر: عقد، مذكرة، بحث، أو ترتيب ملف." data-en="One line on what you need: a contract, a memorandum, research, or a file to organise.">اكتب نوع المطلوب في سطر: عقد، مذكرة، بحث، أو ترتيب ملف.</p>
+          </div>
+          <div class="step">
+            <span class="n" data-ar="الخطوة الثانية" data-en="Step two">الخطوة الثانية</span>
+            <h3 data-ar="تفاصيل الموضوع" data-en="The details">تفاصيل الموضوع</h3>
+            <p data-ar="ابعت المستندات أو صورها، وأقولك لو ناقص شيء قبل أن أبدأ." data-en="Send the documents or photos of them, and I will tell you if anything is missing before I start.">ابعت المستندات أو صورها، وأقولك لو ناقص شيء قبل أن أبدأ.</p>
+          </div>
+          <div class="step">
+            <span class="n" data-ar="الخطوة الثالثة" data-en="Step three">الخطوة الثالثة</span>
+            <h3 data-ar="المدة والأجر" data-en="Timeline and fee">المدة والأجر</h3>
+            <p data-ar="توصلك المدة والأجر كتابةً قبل البدء، ولا يبدأ عمل قبل موافقتك." data-en="You receive the timeline and the fee in writing before any work starts, and nothing starts without your agreement.">توصلك المدة والأجر كتابةً قبل البدء، ولا يبدأ عمل قبل موافقتك.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="contact" id="contact">
+    <div class="wrap">
+      <h2 data-ar="للتواصل" data-en="Get in touch">للتواصل</h2>
+      <p class="lede" data-ar="ابعت تفاصيل المطلوب على واتساب، وأرد عليك في أقرب وقت. للاستفسار المكتوب: البريد الإلكتروني." data-en="Send the details on WhatsApp and I will reply as soon as I can. For written enquiries: email.">ابعت تفاصيل المطلوب على واتساب، وأرد عليك في أقرب وقت. للاستفسار المكتوب: البريد الإلكتروني.</p>
+      <div class="actions">
+        <a class="btn btn-solid" href="https://wa.me/201068434405" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.34-1.4a9.9 9.9 0 0 0 4.7 1.2h.01c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.48 2 12.04 2Zm5.8 14.06c-.24.68-1.4 1.3-1.94 1.35-.5.05-.96.23-3.35-.75-2.86-1.18-4.65-4.15-4.79-4.34-.14-.19-1.13-1.53-1.13-2.92 0-1.39.72-2.07.98-2.35.26-.28.57-.35.76-.35h.55c.17 0 .41-.07.63.5.24.6.8 2.06.87 2.2.07.15.12.32.02.51-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.28.75 1.26 1.62 2.04 1.11 1 2.05 1.31 2.34 1.46.29.14.46.12.63-.07.17-.19.72-.85.91-1.14.19-.29.38-.24.64-.14.26.1 1.66.79 1.95.93.29.14.48.21.55.33.07.12.07.68-.17 1.36Z"/></svg>
+          <span data-ar="واتساب: ٠١٠٦٨ ٤٣٤ ٤٠٥" data-en="WhatsApp: +20 106 843 4405">واتساب: ٠١٠٦٨ ٤٣٤ ٤٠٥</span>
+        </a>
+        <a class="btn btn-line" href="mailto:aboamerahmed656@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+          <span data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</span>
+        </a>
+      </div>
+      <div class="details">
+        <span data-ar="كفر الشيخ، مصر · العمل عن بُعد متاح · مواعيد في كفر الشيخ والإسكندرية" data-en="Kafr El-Sheikh, Egypt · remote work available · meetings in Kafr El-Sheikh and Alexandria">كفر الشيخ، مصر · العمل عن بُعد متاح · مواعيد في كفر الشيخ والإسكندرية</span>
+        <a href="mailto:aboamerahmed656@gmail.com" dir="ltr">aboamerahmed656@gmail.com</a>
+      </div>
+    </div>
   </div>
+
 </main>
 
 <footer>
   <div class="wrap">
     <span data-ar="© ٢٠٢٦ أحمد أبو عامر" data-en="© 2026 Ahmed Abo Amer">© ٢٠٢٦ أحمد أبو عامر</span>
+    <span data-ar="قيد النقابة تحت الإجراء — لم يحلف اليمين بعد." data-en="Bar registration in progress — the oath has not yet been taken.">قيد النقابة تحت الإجراء — لم يحلف اليمين بعد.</span>
     <span data-ar="الموقع تعريفي بالخدمات، وليس استشارة قانونية." data-en="This site describes services; it is not legal advice.">الموقع تعريفي بالخدمات، وليس استشارة قانونية.</span>
   </div>
 </footer>
@@ -456,12 +491,11 @@ Specific, numbered requests, one per line, closing the memorandum.">&lt;b&gt;أ�
 (function(){
   var btn = document.getElementById('lang');
   var titles = {
-    ar: 'أحمد أبو عامر | مساعد قانوني وصياغة عقود',
-    en: 'Ahmed Abo Amer | Legal Assistant and Contract Drafting'
+    ar: 'أحمد أبو عامر — مساعد قانوني وصياغة عقود',
+    en: 'Ahmed Abo Amer — Legal Assistant and Contract Drafting'
   };
   var current = 'ar';
-  btn.addEventListener('click', function(){
-    current = current === 'ar' ? 'en' : 'ar';
+  function apply(){
     var root = document.documentElement;
     root.lang = current;
     root.dir = current === 'ar' ? 'rtl' : 'ltr';
@@ -469,15 +503,15 @@ Specific, numbered requests, one per line, closing the memorandum.">&lt;b&gt;أ�
     for (var i = 0; i < nodes.length; i++) {
       var el = nodes[i];
       var txt = el.getAttribute('data-' + current);
-      if (el.tagName === 'PRE') {
-        el.innerHTML = txt;
-      } else {
-        el.textContent = txt;
-      }
+      if (el.tagName === 'PRE') { el.innerHTML = txt; } else { el.textContent = txt; }
     }
     btn.textContent = current === 'ar' ? 'EN' : 'ع';
     btn.setAttribute('aria-label', current === 'ar' ? 'Switch to English' : 'التبديل إلى العربية');
     document.title = titles[current];
+  }
+  btn.addEventListener('click', function(){
+    current = current === 'ar' ? 'en' : 'ar';
+    apply();
   });
 })();
 </script>
